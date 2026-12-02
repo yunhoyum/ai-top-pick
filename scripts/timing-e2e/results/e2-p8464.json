@@ -1,0 +1,5668 @@
+{
+  "label": "e2",
+  "source_posting_id": 3479,
+  "posting_id": 8464,
+  "run_at": "2026-11-23T07:20:06.866Z",
+  "answer_sec": 20,
+  "question_jobs": [
+    {
+      "application_id": 3965,
+      "status": "완료",
+      "queue_wait_sec": 0.067718,
+      "seconds": 121.072832,
+      "questions": 6,
+      "ai_questions": 4
+    },
+    {
+      "application_id": 3966,
+      "status": "완료",
+      "queue_wait_sec": 121.184467,
+      "seconds": 153.951905,
+      "questions": 6,
+      "ai_questions": 4
+    },
+    {
+      "application_id": 3967,
+      "status": "완료",
+      "queue_wait_sec": 275.158218,
+      "seconds": 121.560341,
+      "questions": 6,
+      "ai_questions": 4
+    }
+  ],
+  "interviews": [
+    {
+      "applicant": "D1",
+      "email": "timing-e2-8464-1@example.com",
+      "application_id": 3965,
+      "submitted": {
+        "posting": {
+          "posting_id": 8464,
+          "position_name": "백엔드 개발자 (신입) [시간측정 e2 ← 3479]",
+          "progress_status": "서류 접수 중",
+          "doc_end_at": "2026-11-24T06:49:26.127998Z",
+          "doc_result_at": "2026-11-25T06:49:26.127998Z"
+        },
+        "form": {
+          "has_education": true,
+          "has_career": false,
+          "has_project": false,
+          "essay_topics": [
+            {
+              "topic_id": 8253,
+              "topic_name": "지원 동기"
+            },
+            {
+              "topic_id": 8254,
+              "topic_name": "성격의 장단점"
+            }
+          ]
+        },
+        "preview": false,
+        "write_status": "제출",
+        "submitted_at": "2026-11-23T06:49:26.966320Z",
+        "profile": {
+          "name": "지원자 D1",
+          "phone": "010-0000-0001",
+          "email": "timing-e2-8464-1@example.com"
+        },
+        "educations": [
+          {
+            "school_name": "한빛대학교",
+            "major": "컴퓨터공학",
+            "period": "2019.03 ~ 2025.02"
+          }
+        ],
+        "careers": [],
+        "projects": [],
+        "skills": [
+          {
+            "skill_name": "Java",
+            "required": true,
+            "score": 4
+          },
+          {
+            "skill_name": "SQL",
+            "required": true,
+            "score": 4
+          }
+        ],
+        "cases": [
+          {
+            "skill_name": "Java",
+            "content": "[하이브리드 검색과 리랭킹] 사내 위키 챗봇에서 'retry.enabled'나 'E-4031' 같은 설정 키와 오류 코드를 물으면 벡터 검색이 정답 문서를 찾지 못했습니다. 실패한 질문 40개를 보니 31개가 설정 키나 오류 코드가 들어간 질문이었습니다. 설정 키처럼 글자가 정확히 같아야 하는 질문은 키워드 검색이, 표현이 다른 질문은 벡터 검색이 강하다고 판단해 두 검색을 함께 쓰기로 했습니다. 두 검색의 점수 척도가 달라 점수 대신 순위로 합치는 RRF(k=60)를 썼고, 합친 후보 30개를 Cross-Encoder 리랭커(bge-reranker-v2-m3)로 다시 정렬해 상위 5개만 LLM에 넘겼습니다. 질문 150개 평가셋에서 상위 5개 안에 정답이 든 비율이 72%에서 86%로 올랐고, 응답 시간은 평균 0.4초 늘었습니다."
+          },
+          {
+            "skill_name": "SQL",
+            "content": "[LangGraph 재검색] 검색된 문서가 질문과 관련이 없을 때 답변이 엉뚱하게 나오는 문제가 있어서 LangGraph로 문서 평가 노드를 만들었습니다. 관련 문서가 부족하면 질의를 다시 쓰고 다시 검색하도록 했습니다. 답변 품질이 좋아졌습니다."
+          }
+        ],
+        "essays": [
+          {
+            "topic_id": 8253,
+            "content": "저는 AI 분야에서 최고의 전문가가 되고 싶습니다. 귀사는 업계를 선도하는 기업이며 성장 가능성이 매우 크다고 생각합니다. 저는 책임감이 강하고 소통을 잘하며 어떤 일이든 최선을 다합니다. 입사하게 된다면 열정을 가지고 회사의 발전에 기여하는 인재가 되겠습니다."
+          },
+          {
+            "topic_id": 8254,
+            "content": "저는 포기하지 않는 사람입니다. 어려운 문제가 생겨도 끝까지 해결해 왔습니다. 개발을 하면서 많은 어려움이 있었지만 항상 꾸준히 노력했고 결국 좋은 결과를 얻었습니다. 이런 끈기는 저의 가장 큰 장점이며, 귀사에서도 어떤 문제든 끝까지 해결하겠습니다."
+          }
+        ],
+        "portfolio": {
+          "file_name": "portfolio.pdf",
+          "file_size": 48
+        }
+      },
+      "transitions": [
+        {
+          "question_id": 3080,
+          "reason": "button",
+          "next": 3081,
+          "seconds": 33.891,
+          "kind": "직무",
+          "next_kind": "직무"
+        },
+        {
+          "question_id": 3081,
+          "reason": "button",
+          "next": 3082,
+          "seconds": 30.382,
+          "kind": "직무",
+          "next_kind": "인성"
+        },
+        {
+          "question_id": 3082,
+          "reason": "button",
+          "next": 3083,
+          "seconds": 29.666,
+          "kind": "인성",
+          "next_kind": "인성"
+        },
+        {
+          "question_id": 3083,
+          "reason": "button",
+          "next": 3084,
+          "seconds": 27.409,
+          "kind": "인성",
+          "next_kind": "기업"
+        },
+        {
+          "question_id": 3084,
+          "reason": "button",
+          "next": 3085,
+          "seconds": 29.484,
+          "kind": "기업",
+          "next_kind": "기업"
+        },
+        {
+          "question_id": 3085,
+          "reason": "button",
+          "next": "interview_end",
+          "seconds": 26.724,
+          "kind": "기업",
+          "next_kind": "interview_end"
+        }
+      ],
+      "frames": [
+        {
+          "t": 1795416973141,
+          "dir": "recv",
+          "msg": {
+            "type": "connected",
+            "session_id": 817
+          }
+        },
+        {
+          "t": 1795416979500,
+          "dir": "recv",
+          "msg": {
+            "type": "question",
+            "question_id": 3080,
+            "seq": 1,
+            "total": 6,
+            "text": "KnowBridge 프로젝트에서 사용하신 RRF(k=60)와 Cross-Encoder 리랭커를 활용한 후보 정렬 기법을 회사의 문서 검색 시스템에 어떻게 적용하여 검색 실패율@20을 개선할 수 있을까요?",
+            "think_sec": 5,
+            "answer_sec": 60
+          }
+        },
+        {
+          "t": 1795416979572,
+          "dir": "recv",
+          "msg": {
+            "type": "audio"
+          }
+        },
+        {
+          "t": 1795416993907,
+          "dir": "sent",
+          "msg": {
+            "type": "question_audio_ended",
+            "question_id": 3080
+          }
+        },
+        {
+          "t": 1795416993909,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "think",
+            "ends_at": "2026-11-23T06:56:38.908175+00:00"
+          }
+        },
+        {
+          "t": 1795416999557,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "answer",
+            "ends_at": "2026-11-23T06:57:38.909230+00:00"
+          }
+        },
+        {
+          "t": 1795417001594,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이상",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417002499,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이상입니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417003363,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네,",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417003364,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417004263,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드린",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417005164,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리겠습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417006397,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417007265,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417008214,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417009423,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API의 응답이 느려질",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417010319,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API에 은퇴",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417010319,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "느려지는 문제가",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417010947,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "느려지는 문제가 있었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417012092,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417012976,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417014213,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417015112,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을 찾지",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417015710,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을 찾았고,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417016878,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417017832,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417018676,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417019915,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417020208,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417020793,
+          "dir": "sent",
+          "msg": {
+            "type": "answer_done",
+            "question_id": 3080
+          }
+        },
+        {
+          "t": 1795417021006,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417021014,
+          "dir": "recv",
+          "msg": {
+            "type": "answer_end",
+            "question_id": 3080,
+            "reason": "button"
+          }
+        },
+        {
+          "t": 1795417021016,
+          "dir": "recv",
+          "msg": {
+            "type": "evaluating",
+            "question_id": 3080
+          }
+        },
+        {
+          "t": 1795417054905,
+          "dir": "recv",
+          "msg": {
+            "type": "question",
+            "question_id": 3081,
+            "seq": 2,
+            "total": 6,
+            "text": "KnowBridge 프로젝트에서 자연어 처리와 질의응답 시스템을 구축한 경험을 바탕으로, 사내 기술문서의 분산 저장소(Confluence 위키, Git 저장소, PDF 운영 매뉴얼 등)에서 정보를 효율적으로 검색하고 통합하는 방법을 어떻게 적용하여 개발자들의 문서 검색 시간을 단축시킬 수 있을까요?",
+            "think_sec": 5,
+            "answer_sec": 60
+          }
+        },
+        {
+          "t": 1795417055016,
+          "dir": "recv",
+          "msg": {
+            "type": "audio"
+          }
+        },
+        {
+          "t": 1795417076744,
+          "dir": "sent",
+          "msg": {
+            "type": "question_audio_ended",
+            "question_id": 3081
+          }
+        },
+        {
+          "t": 1795417076745,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "think",
+            "ends_at": "2026-11-23T06:58:01.744630+00:00"
+          }
+        },
+        {
+          "t": 1795417082229,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "answer",
+            "ends_at": "2026-11-23T06:59:01.745248+00:00"
+          }
+        },
+        {
+          "t": 1795417084485,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과제",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417085444,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417086298,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417087564,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는 습관을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417088407,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417088408,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "습관을 갖게 되었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417088697,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "갖게 되었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417089696,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이상",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417090501,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이상입니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417091400,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네,",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417091401,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417092589,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리기",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417093205,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리겠습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417094399,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417095305,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417096516,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417097410,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API의 응답이 느려질",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417098311,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API의 응답이 느려지는 문제가",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417099205,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "있었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417100104,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417101017,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417102227,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417103022,
+          "dir": "sent",
+          "msg": {
+            "type": "answer_done",
+            "question_id": 3081
+          }
+        },
+        {
+          "t": 1795417103121,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을 찾지",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417103213,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을 찾아",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417103223,
+          "dir": "recv",
+          "msg": {
+            "type": "answer_end",
+            "question_id": 3081,
+            "reason": "button"
+          }
+        },
+        {
+          "t": 1795417103226,
+          "dir": "recv",
+          "msg": {
+            "type": "evaluating",
+            "question_id": 3081
+          }
+        },
+        {
+          "t": 1795417133605,
+          "dir": "recv",
+          "msg": {
+            "type": "question",
+            "question_id": 3082,
+            "seq": 3,
+            "total": 6,
+            "text": "포기하지 않는 태도를 보여주었던 구체적인 상황은 무엇이며, 그 상황에서 어떻게 끝까지 파고드는 자세를 발휘하셨나요?",
+            "think_sec": 5,
+            "answer_sec": 60
+          }
+        },
+        {
+          "t": 1795417133652,
+          "dir": "recv",
+          "msg": {
+            "type": "audio"
+          }
+        },
+        {
+          "t": 1795417143181,
+          "dir": "sent",
+          "msg": {
+            "type": "question_audio_ended",
+            "question_id": 3082
+          }
+        },
+        {
+          "t": 1795417143183,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "think",
+            "ends_at": "2026-11-23T06:59:08.182824+00:00"
+          }
+        },
+        {
+          "t": 1795417148633,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "answer",
+            "ends_at": "2026-11-23T07:00:08.183819+00:00"
+          }
+        },
+        {
+          "t": 1795417150015,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417150312,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417152078,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리겠습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417152978,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417154211,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417155081,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417156019,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API의 응답이 느려질",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417156887,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API의 응답이 느려질",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417157183,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "문제가 있었",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417157785,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "문제가 있었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417158687,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417159883,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417160783,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417161987,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417162586,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을 찾았고,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417163518,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417164687,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417165587,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417166487,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417166788,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417167982,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417168884,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417169188,
+          "dir": "sent",
+          "msg": {
+            "type": "answer_done",
+            "question_id": 3082
+          }
+        },
+        {
+          "t": 1795417169339,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417169346,
+          "dir": "recv",
+          "msg": {
+            "type": "answer_end",
+            "question_id": 3082,
+            "reason": "button"
+          }
+        },
+        {
+          "t": 1795417169348,
+          "dir": "recv",
+          "msg": {
+            "type": "evaluating",
+            "question_id": 3082
+          }
+        },
+        {
+          "t": 1795417199012,
+          "dir": "recv",
+          "msg": {
+            "type": "question",
+            "question_id": 3083,
+            "seq": 4,
+            "total": 6,
+            "text": "과거에 직면한 복잡한 문제 상황에서 끝까지 해결하려는 노력을 어떻게 보여주셨는지 간단히 설명해 주실 수 있을까요?",
+            "think_sec": 5,
+            "answer_sec": 60
+          }
+        },
+        {
+          "t": 1795417199060,
+          "dir": "recv",
+          "msg": {
+            "type": "audio"
+          }
+        },
+        {
+          "t": 1795417208809,
+          "dir": "sent",
+          "msg": {
+            "type": "question_audio_ended",
+            "question_id": 3083
+          }
+        },
+        {
+          "t": 1795417208811,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "think",
+            "ends_at": "2026-11-23T07:00:13.810865+00:00"
+          }
+        },
+        {
+          "t": 1795417214480,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "answer",
+            "ends_at": "2026-11-23T07:01:13.810882+00:00"
+          }
+        },
+        {
+          "t": 1795417215975,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "문제가 있어",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417216570,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "문제가 있었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417217708,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417218664,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417219817,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417220721,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417221327,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을 찾았고,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417222518,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417223472,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417224334,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417225528,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417225836,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417226706,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 별",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417227624,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417228823,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417229733,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417230329,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417231206,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417232428,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측과",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417233346,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417234222,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는 습관을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417235400,
+          "dir": "sent",
+          "msg": {
+            "type": "answer_done",
+            "question_id": 3083
+          }
+        },
+        {
+          "t": 1795417235435,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417235437,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "습관을 갖게 되었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417235652,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "갖게 되었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417235666,
+          "dir": "recv",
+          "msg": {
+            "type": "answer_end",
+            "question_id": 3083,
+            "reason": "button"
+          }
+        },
+        {
+          "t": 1795417235668,
+          "dir": "recv",
+          "msg": {
+            "type": "evaluating",
+            "question_id": 3083
+          }
+        },
+        {
+          "t": 1795417263075,
+          "dir": "recv",
+          "msg": {
+            "type": "question",
+            "question_id": 3084,
+            "seq": 5,
+            "total": 6,
+            "text": "Q1",
+            "think_sec": 5,
+            "answer_sec": 60
+          }
+        },
+        {
+          "t": 1795417263081,
+          "dir": "recv",
+          "msg": {
+            "type": "audio"
+          }
+        },
+        {
+          "t": 1795417264477,
+          "dir": "sent",
+          "msg": {
+            "type": "question_audio_ended",
+            "question_id": 3084
+          }
+        },
+        {
+          "t": 1795417264479,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "think",
+            "ends_at": "2026-11-23T07:01:09.478796+00:00"
+          }
+        },
+        {
+          "t": 1795417270129,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "answer",
+            "ends_at": "2026-11-23T07:02:09.479447+00:00"
+          }
+        },
+        {
+          "t": 1795417271591,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "프로젝트에서",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417272440,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "프로젝트에서 주문 API",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417273641,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "프로젝트에서 주문 API의 응답이 느려",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417274588,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "프로젝트에서 주문 API의 응답이 느려지는 문제가",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417275513,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "프로젝트에서 주문 API의 응답이 느려지는 문제가 있었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417276378,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417277281,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417278486,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417279386,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을 찾기",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417280250,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을 찾았고,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417281184,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417282108,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417283287,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417284186,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417284460,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417285370,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 별",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417286553,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417287485,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417288684,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417288978,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417290148,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417291050,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측과",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417291532,
+          "dir": "sent",
+          "msg": {
+            "type": "answer_done",
+            "question_id": 3084
+          }
+        },
+        {
+          "t": 1795417291795,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417291800,
+          "dir": "recv",
+          "msg": {
+            "type": "answer_end",
+            "question_id": 3084,
+            "reason": "button"
+          }
+        },
+        {
+          "t": 1795417291802,
+          "dir": "recv",
+          "msg": {
+            "type": "evaluating",
+            "question_id": 3084
+          }
+        },
+        {
+          "t": 1795417321284,
+          "dir": "recv",
+          "msg": {
+            "type": "question",
+            "question_id": 3085,
+            "seq": 6,
+            "total": 6,
+            "text": "Q2",
+            "think_sec": 5,
+            "answer_sec": 60
+          }
+        },
+        {
+          "t": 1795417321290,
+          "dir": "recv",
+          "msg": {
+            "type": "audio"
+          }
+        },
+        {
+          "t": 1795417322685,
+          "dir": "sent",
+          "msg": {
+            "type": "question_audio_ended",
+            "question_id": 3085
+          }
+        },
+        {
+          "t": 1795417322688,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "think",
+            "ends_at": "2026-11-23T07:02:07.687488+00:00"
+          }
+        },
+        {
+          "t": 1795417328130,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "answer",
+            "ends_at": "2026-11-23T07:03:07.688203+00:00"
+          }
+        },
+        {
+          "t": 1795417329646,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417330462,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 중국",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417331569,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API의",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417332472,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API의 응답이 느려지는",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417333374,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API의 응답이 느려지는 문제가 있었을",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417333982,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "있었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417335174,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417336076,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417336976,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417338179,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417338792,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을 찾았고,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417339675,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417340875,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417341780,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417342978,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417343279,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417344173,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 별",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417345074,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417346283,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417347179,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417347779,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417348675,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417349575,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측된",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417349696,
+          "dir": "sent",
+          "msg": {
+            "type": "answer_done",
+            "question_id": 3085
+          }
+        },
+        {
+          "t": 1795417349847,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측된",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417349855,
+          "dir": "recv",
+          "msg": {
+            "type": "answer_end",
+            "question_id": 3085,
+            "reason": "button"
+          }
+        },
+        {
+          "t": 1795417349857,
+          "dir": "recv",
+          "msg": {
+            "type": "evaluating",
+            "question_id": 3085
+          }
+        },
+        {
+          "t": 1795417376579,
+          "dir": "recv",
+          "msg": {
+            "type": "interview_end",
+            "answered_count": 6,
+            "ended_at": "2026-11-23T07:02:56.565401+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "applicant": "D2",
+      "email": "timing-e2-8464-2@example.com",
+      "application_id": 3966,
+      "submitted": {
+        "posting": {
+          "posting_id": 8464,
+          "position_name": "백엔드 개발자 (신입) [시간측정 e2 ← 3479]",
+          "progress_status": "서류 접수 중",
+          "doc_end_at": "2026-11-24T06:49:26.127998Z",
+          "doc_result_at": "2026-11-25T06:49:26.127998Z"
+        },
+        "form": {
+          "has_education": true,
+          "has_career": false,
+          "has_project": false,
+          "essay_topics": [
+            {
+              "topic_id": 8253,
+              "topic_name": "지원 동기"
+            },
+            {
+              "topic_id": 8254,
+              "topic_name": "성격의 장단점"
+            }
+          ]
+        },
+        "preview": false,
+        "write_status": "제출",
+        "submitted_at": "2026-11-23T06:49:27.770862Z",
+        "profile": {
+          "name": "지원자 D2",
+          "phone": "010-0000-0002",
+          "email": "timing-e2-8464-2@example.com"
+        },
+        "educations": [
+          {
+            "school_name": "새봄대학교",
+            "major": "정보통신공학",
+            "period": "2017.03 ~ 2023.02"
+          }
+        ],
+        "careers": [],
+        "projects": [],
+        "skills": [
+          {
+            "skill_name": "Java",
+            "required": true,
+            "score": 4
+          },
+          {
+            "skill_name": "SQL",
+            "required": true,
+            "score": 4
+          }
+        ],
+        "cases": [
+          {
+            "skill_name": "Java",
+            "content": "[Prometheus·Grafana 관측] 주문 API가 느려져도 고객 문의가 들어온 뒤에야 알았습니다. 지난 분기 장애 6건을 보니 처음 알아챈 시점이 평균 32분 늦었습니다. 평균 지연은 정상인데 일부 요청만 느린 경우가 많아 평균 대신 P95 지연을 기준으로 삼았습니다. Prometheus 히스토그램으로 API별 지연과 오류율을 모으고, Grafana 대시보드를 만들고, P95 지연이 5분 동안 1.5초를 넘으면 슬랙으로 알림이 가게 했습니다. 이후 장애 4건은 알림으로 평균 5분 안에 알아챘습니다."
+          },
+          {
+            "skill_name": "SQL",
+            "content": "[FAQ 검색 챗봇] 상담 에이전트에 FAQ 검색을 붙였는데 답변 중간이 잘린 청크가 검색돼 엉뚱한 답이 나왔습니다. 청크가 작아서 문맥이 끊긴다고 보고 청크 크기를 300토큰에서 2,000토큰으로 키웠습니다. 한 청크에 FAQ가 여러 개 들어가 문맥이 끊기는 문제는 줄었고, 상담원이 보기에 답변이 더 자연스러워졌다는 의견을 받았습니다."
+          }
+        ],
+        "essays": [
+          {
+            "topic_id": 8253,
+            "content": "상담 에이전트를 운영하면서 답변 품질의 대부분이 검색에서 정해진다는 것을 알게 됐습니다. 에이전트가 틀린 답을 한 사례 50건을 직접 확인했더니 34건이 맞는 문서를 찾지 못한 경우였습니다. 그런데 저는 검색을 제대로 개선해 본 경험이 없어 청크 크기만 바꿔 보는 데서 멈췄습니다. 사내 문서 RAG를 지표로 재며 개선하는 이 직무에서 검색 단계를 깊이 배우고, 제가 가진 에이전트 설계와 운영 관측 경험을 보태고 싶어 지원했습니다."
+          },
+          {
+            "topic_id": 8254,
+            "content": "주문 API가 하루 한두 번 10초 넘게 멈추는 문제가 석 달 동안 원인을 모른 채 남아 있었습니다. 팀에서는 DB 부하라고 추측했지만, 저는 추측으로 고치기 전에 근거를 모으자고 제안했습니다. 느린 요청 200건의 트레이스를 모아 보니 모두 같은 외부 배송 API를 호출하고 있었고, 그 API에 타임아웃이 설정되어 있지 않았습니다. 타임아웃과 재시도 횟수를 정하고 나서 10초 넘는 요청이 사라졌습니다. 원인과 확인 과정, 바꾼 설정의 이유를 장애 회고 문서로 남겼고, 이후 팀은 외부 API를 추가할 때 이 문서의 점검 목록을 씁니다. 처음에 제가 원인을 모른다고 솔직히 말하고 데이터부터 모은 것이 문제를 푼 계기였다고 생각합니다."
+          }
+        ],
+        "portfolio": {
+          "file_name": "portfolio.pdf",
+          "file_size": 48
+        }
+      },
+      "transitions": [
+        {
+          "question_id": 3086,
+          "reason": "button",
+          "next": 3098,
+          "seconds": 101.675,
+          "kind": "직무",
+          "next_kind": "꼬리질문"
+        },
+        {
+          "question_id": 3098,
+          "reason": "button",
+          "next": 3088,
+          "seconds": 32.02,
+          "kind": "꼬리질문",
+          "next_kind": "인성"
+        },
+        {
+          "question_id": 3088,
+          "reason": "button",
+          "next": 3089,
+          "seconds": 27.34,
+          "kind": "인성",
+          "next_kind": "인성"
+        },
+        {
+          "question_id": 3089,
+          "reason": "button",
+          "next": 3090,
+          "seconds": 25.123,
+          "kind": "인성",
+          "next_kind": "기업"
+        },
+        {
+          "question_id": 3090,
+          "reason": "button",
+          "next": 3091,
+          "seconds": 29.481,
+          "kind": "기업",
+          "next_kind": "기업"
+        },
+        {
+          "question_id": 3091,
+          "reason": "button",
+          "next": "interview_end",
+          "seconds": 27.731,
+          "kind": "기업",
+          "next_kind": "interview_end"
+        }
+      ],
+      "frames": [
+        {
+          "t": 1795417421318,
+          "dir": "recv",
+          "msg": {
+            "type": "connected",
+            "session_id": 818
+          }
+        },
+        {
+          "t": 1795417427278,
+          "dir": "recv",
+          "msg": {
+            "type": "question",
+            "question_id": 3086,
+            "seq": 1,
+            "total": 6,
+            "text": "Prometheus를 활용해 지연 시간과 오류율을 모니터링하고 Grafana 대시보드를 구축한 경험을 바탕으로, 회사의 P95 응답 시간 목표(4초 이하) 달성을 위해 어떤 전략을 적용하여 실시간 성능 최적화를 진행할 수 있을까요?",
+            "think_sec": 5,
+            "answer_sec": 60
+          }
+        },
+        {
+          "t": 1795417427370,
+          "dir": "recv",
+          "msg": {
+            "type": "audio"
+          }
+        },
+        {
+          "t": 1795417444782,
+          "dir": "sent",
+          "msg": {
+            "type": "question_audio_ended",
+            "question_id": 3086
+          }
+        },
+        {
+          "t": 1795417444784,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "think",
+            "ends_at": "2026-11-23T07:04:09.783641+00:00"
+          }
+        },
+        {
+          "t": 1795417450268,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "answer",
+            "ends_at": "2026-11-23T07:05:09.782853+00:00"
+          }
+        },
+        {
+          "t": 1795417451775,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417452580,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드린",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417453412,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리겠습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417454313,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417455546,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417456448,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417457321,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API의 응답이 느려질",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417458549,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API의 응답이 느려지는",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417458821,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "문제가 있었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417459123,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "문제가 있었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417460016,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417461251,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417462125,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417463350,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417463926,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을 찾았고,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417464849,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417466021,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417466923,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417468132,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417468132,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417469318,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417470251,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417471059,
+          "dir": "sent",
+          "msg": {
+            "type": "answer_done",
+            "question_id": 3086
+          }
+        },
+        {
+          "t": 1795417471223,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417471232,
+          "dir": "recv",
+          "msg": {
+            "type": "answer_end",
+            "question_id": 3086,
+            "reason": "button"
+          }
+        },
+        {
+          "t": 1795417471235,
+          "dir": "recv",
+          "msg": {
+            "type": "evaluating",
+            "question_id": 3086
+          }
+        },
+        {
+          "t": 1795417572907,
+          "dir": "recv",
+          "msg": {
+            "type": "question",
+            "question_id": 3098,
+            "seq": 2,
+            "total": 6,
+            "text": "인덱스 추가와 캐시 활용 전략이 실시간 성능 최적화에 어떻게 구체적으로 기여했는지, 그리고 이러한 방법들이 장기적으로 유지보수에 어떤 영향을 미칠 수 있다고 생각하는지 설명해 주실 수 있나요?",
+            "think_sec": 5,
+            "answer_sec": 60
+          }
+        },
+        {
+          "t": 1795417572986,
+          "dir": "recv",
+          "msg": {
+            "type": "audio"
+          }
+        },
+        {
+          "t": 1795417588017,
+          "dir": "sent",
+          "msg": {
+            "type": "question_audio_ended",
+            "question_id": 3098
+          }
+        },
+        {
+          "t": 1795417588019,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "think",
+            "ends_at": "2026-11-23T07:06:33.017665+00:00"
+          }
+        },
+        {
+          "t": 1795417593653,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "answer",
+            "ends_at": "2026-11-23T07:07:33.017818+00:00"
+          }
+        },
+        {
+          "t": 1795417595146,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "갖게 되었",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417595736,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "갖게 되었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417596891,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이상",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417597480,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이상입니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417598423,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네,",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417598423,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417599607,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리기",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417600202,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리겠습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417601383,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417602281,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417603514,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417604452,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API의 응답이 느려질",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417605344,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API에 응태",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417605345,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "느려지는 문제가 있어",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417606192,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "느려지는 문제가 있었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417607090,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417607991,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417609240,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417610132,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417611080,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을 찾았고,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417611926,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417612821,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417614035,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417614953,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417615232,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417615486,
+          "dir": "sent",
+          "msg": {
+            "type": "answer_done",
+            "question_id": 3098
+          }
+        },
+        {
+          "t": 1795417615800,
+          "dir": "recv",
+          "msg": {
+            "type": "answer_end",
+            "question_id": 3098,
+            "reason": "button"
+          }
+        },
+        {
+          "t": 1795417615802,
+          "dir": "recv",
+          "msg": {
+            "type": "evaluating",
+            "question_id": 3098
+          }
+        },
+        {
+          "t": 1795417647820,
+          "dir": "recv",
+          "msg": {
+            "type": "question",
+            "question_id": 3088,
+            "seq": 3,
+            "total": 6,
+            "text": "팀 내에서 문제 해결을 위해 근거를 모으는 태도를 보였던 경험에서, 어떻게 끝까지 파고드는 태도를 발휘하여 팀의 추측을 검증하고 개선 방안을 제시했는지 설명해 주실 수 있나요?",
+            "think_sec": 5,
+            "answer_sec": 60
+          }
+        },
+        {
+          "t": 1795417647890,
+          "dir": "recv",
+          "msg": {
+            "type": "audio"
+          }
+        },
+        {
+          "t": 1795417661675,
+          "dir": "sent",
+          "msg": {
+            "type": "question_audio_ended",
+            "question_id": 3088
+          }
+        },
+        {
+          "t": 1795417661677,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "think",
+            "ends_at": "2026-11-23T07:07:46.675641+00:00"
+          }
+        },
+        {
+          "t": 1795417667318,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "answer",
+            "ends_at": "2026-11-23T07:08:46.676511+00:00"
+          }
+        },
+        {
+          "t": 1795417668794,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "원인을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417669688,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "원인을 찾았고,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417670587,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417671497,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417672662,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417673559,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417673940,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417675059,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417676023,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417676912,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417678070,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417678432,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417679546,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과제",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417680500,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417681709,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417682607,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는 습관을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417683534,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417683534,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "갖게 되었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417683768,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "갖게 되었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417684960,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이상",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417685591,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이상입니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417686455,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네,",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417686787,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417687684,
+          "dir": "sent",
+          "msg": {
+            "type": "answer_done",
+            "question_id": 3088
+          }
+        },
+        {
+          "t": 1795417687695,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리기",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417687973,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리겠습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417687981,
+          "dir": "recv",
+          "msg": {
+            "type": "answer_end",
+            "question_id": 3088,
+            "reason": "button"
+          }
+        },
+        {
+          "t": 1795417687983,
+          "dir": "recv",
+          "msg": {
+            "type": "evaluating",
+            "question_id": 3088
+          }
+        },
+        {
+          "t": 1795417715321,
+          "dir": "recv",
+          "msg": {
+            "type": "question",
+            "question_id": 3089,
+            "seq": 4,
+            "total": 6,
+            "text": "과거에 직면한 복잡한 문제 상황에서 끝까지 해결하려는 노력을 어떻게 보여주셨는지 간단히 설명해 주실 수 있을까요?",
+            "think_sec": 5,
+            "answer_sec": 60
+          }
+        },
+        {
+          "t": 1795417715369,
+          "dir": "recv",
+          "msg": {
+            "type": "audio"
+          }
+        },
+        {
+          "t": 1795417725123,
+          "dir": "sent",
+          "msg": {
+            "type": "question_audio_ended",
+            "question_id": 3089
+          }
+        },
+        {
+          "t": 1795417725125,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "think",
+            "ends_at": "2026-11-23T07:08:50.123732+00:00"
+          }
+        },
+        {
+          "t": 1795417730729,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "answer",
+            "ends_at": "2026-11-23T07:09:50.124663+00:00"
+          }
+        },
+        {
+          "t": 1795417732758,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "캐시에 두었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417733590,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 별",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417734551,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 은당",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417735753,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417736595,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417737194,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417738093,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417739294,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측과",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417740200,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417741097,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는 습관을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417742002,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417742002,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "습관을 갖게 되었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417742596,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "갖게 되었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417743499,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이상",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417744093,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이상입니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417745340,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네,",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417745347,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417746189,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리기",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417747089,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리겠습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417747990,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417749190,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417750093,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417751296,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API의 응답이 느려질",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417751880,
+          "dir": "sent",
+          "msg": {
+            "type": "answer_done",
+            "question_id": 3089
+          }
+        },
+        {
+          "t": 1795417752046,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API의 응답이 느려지는 문제가",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417752053,
+          "dir": "recv",
+          "msg": {
+            "type": "answer_end",
+            "question_id": 3089,
+            "reason": "button"
+          }
+        },
+        {
+          "t": 1795417752056,
+          "dir": "recv",
+          "msg": {
+            "type": "evaluating",
+            "question_id": 3089
+          }
+        },
+        {
+          "t": 1795417777176,
+          "dir": "recv",
+          "msg": {
+            "type": "question",
+            "question_id": 3090,
+            "seq": 5,
+            "total": 6,
+            "text": "Q1",
+            "think_sec": 5,
+            "answer_sec": 60
+          }
+        },
+        {
+          "t": 1795417777183,
+          "dir": "recv",
+          "msg": {
+            "type": "audio"
+          }
+        },
+        {
+          "t": 1795417778581,
+          "dir": "sent",
+          "msg": {
+            "type": "question_audio_ended",
+            "question_id": 3090
+          }
+        },
+        {
+          "t": 1795417778583,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "think",
+            "ends_at": "2026-11-23T07:09:43.582689+00:00"
+          }
+        },
+        {
+          "t": 1795417784233,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "answer",
+            "ends_at": "2026-11-23T07:10:43.582842+00:00"
+          }
+        },
+        {
+          "t": 1795417785675,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "계획을 확인해서",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417786583,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "계획을 확인해서 원인을 찾았고",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417787178,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "계획을 확인해서 원인을 찾았고,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417788079,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417788983,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417790175,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417791064,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417791351,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417792302,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 별",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417793502,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417794355,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417795561,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417795858,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417797088,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417797980,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측과",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417798854,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417800066,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는 습관을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417800986,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417800991,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "갖게 되었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417801257,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "갖게 되었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417802444,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이상",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417803084,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이상입니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417803978,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네,",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417804274,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417805140,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리기",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417806027,
+          "dir": "sent",
+          "msg": {
+            "type": "answer_done",
+            "question_id": 3090
+          }
+        },
+        {
+          "t": 1795417806041,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리겠습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417806250,
+          "dir": "recv",
+          "msg": {
+            "type": "answer_end",
+            "question_id": 3090,
+            "reason": "button"
+          }
+        },
+        {
+          "t": 1795417806254,
+          "dir": "recv",
+          "msg": {
+            "type": "evaluating",
+            "question_id": 3090
+          }
+        },
+        {
+          "t": 1795417835731,
+          "dir": "recv",
+          "msg": {
+            "type": "question",
+            "question_id": 3091,
+            "seq": 6,
+            "total": 6,
+            "text": "Q2",
+            "think_sec": 5,
+            "answer_sec": 60
+          }
+        },
+        {
+          "t": 1795417835737,
+          "dir": "recv",
+          "msg": {
+            "type": "audio"
+          }
+        },
+        {
+          "t": 1795417837129,
+          "dir": "sent",
+          "msg": {
+            "type": "question_audio_ended",
+            "question_id": 3091
+          }
+        },
+        {
+          "t": 1795417837131,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "think",
+            "ends_at": "2026-11-23T07:10:42.130824+00:00"
+          }
+        },
+        {
+          "t": 1795417842800,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "answer",
+            "ends_at": "2026-11-23T07:11:42.130169+00:00"
+          }
+        },
+        {
+          "t": 1795417844281,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "계획을 확인해",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417845164,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "계획을 확인해서 원인을 찾아",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417845723,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "계획을 확인해서 원인을 찾았고,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417846953,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417847851,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417848821,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417849982,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417850239,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417851125,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 별",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417852036,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417853227,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417854150,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417854744,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417855635,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417856828,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측된",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417857772,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417858643,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는 습관을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417859852,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417859853,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "습관을 갖게 되었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417860151,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "갖게 되었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417861039,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이상",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417861689,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이상입니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417862837,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네,",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417862838,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417863728,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리기",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417864209,
+          "dir": "sent",
+          "msg": {
+            "type": "answer_done",
+            "question_id": 3091
+          }
+        },
+        {
+          "t": 1795417864442,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리겠습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417864455,
+          "dir": "recv",
+          "msg": {
+            "type": "answer_end",
+            "question_id": 3091,
+            "reason": "button"
+          }
+        },
+        {
+          "t": 1795417864457,
+          "dir": "recv",
+          "msg": {
+            "type": "evaluating",
+            "question_id": 3091
+          }
+        },
+        {
+          "t": 1795417892186,
+          "dir": "recv",
+          "msg": {
+            "type": "interview_end",
+            "answered_count": 6,
+            "ended_at": "2026-11-23T07:11:32.172511+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "applicant": "D3",
+      "email": "timing-e2-8464-3@example.com",
+      "application_id": 3967,
+      "submitted": {
+        "posting": {
+          "posting_id": 8464,
+          "position_name": "백엔드 개발자 (신입) [시간측정 e2 ← 3479]",
+          "progress_status": "서류 접수 중",
+          "doc_end_at": "2026-11-24T06:49:26.127998Z",
+          "doc_result_at": "2026-11-25T06:49:26.127998Z"
+        },
+        "form": {
+          "has_education": true,
+          "has_career": false,
+          "has_project": false,
+          "essay_topics": [
+            {
+              "topic_id": 8253,
+              "topic_name": "지원 동기"
+            },
+            {
+              "topic_id": 8254,
+              "topic_name": "성격의 장단점"
+            }
+          ]
+        },
+        "preview": false,
+        "write_status": "제출",
+        "submitted_at": "2026-11-23T06:49:28.533651Z",
+        "profile": {
+          "name": "지원자 D3",
+          "phone": "010-0000-0003",
+          "email": "timing-e2-8464-3@example.com"
+        },
+        "educations": [
+          {
+            "school_name": "푸른대학교",
+            "major": "모바일소프트웨어",
+            "period": "2016.03 ~ 2022.02"
+          }
+        ],
+        "careers": [],
+        "projects": [],
+        "skills": [
+          {
+            "skill_name": "Java",
+            "required": true,
+            "score": 4
+          },
+          {
+            "skill_name": "SQL",
+            "required": true,
+            "score": 4
+          }
+        ],
+        "cases": [
+          {
+            "skill_name": "Java",
+            "content": "[React Native 이미지 로딩] 상품 상세 화면에 들어가면 이미지가 늦게 떠서 이탈률이 높았습니다. 로그를 보니 상세 화면 첫 이미지가 뜨기까지 평균 2.8초가 걸렸고, 원본 이미지(평균 1.9MB)를 그대로 받고 있었습니다. 이미지 서버에서 화면 크기에 맞춘 WebP를 받도록 바꾸고, 목록 화면에서 상세 화면 첫 이미지를 미리 받아 두었습니다. 캐시 라이브러리는 디스크 캐시와 우선순위 지정을 지원하는 FastImage를 골랐습니다. 첫 이미지 표시 시간이 2.8초에서 0.9초로 줄었고, 상세 화면 이탈률이 18%에서 12%로 내려갔습니다."
+          }
+        ],
+        "essays": [
+          {
+            "topic_id": 8253,
+            "content": "앱 고객센터에 들어오는 질문 대부분이 이미 도움말에 있는 내용이라는 것을 알고, 도움말 검색을 개선하는 일에 관심이 생겼습니다. 아직 RAG를 직접 만들어 본 적은 없어 온라인 강의로 LangChain 기초를 공부하고 있습니다. 사용자가 원하는 정보를 빨리 찾게 하는 일이라는 점에서 앱 성능을 개선해 온 경험과 이어진다고 생각해 지원했습니다."
+          },
+          {
+            "topic_id": 8254,
+            "content": "결제 화면에서 특정 기기만 앱이 꺼지는 문제가 있었습니다. 재현이 되지 않아 팀에서는 기기 문제로 보고 넘어가자는 의견도 있었습니다. 저는 원인을 모르는 상태로 두면 같은 문제가 다시 생긴다고 보고, 크래시 리포트 1,200건을 기기와 OS 버전별로 나눴습니다. 92%가 메모리 4GB 이하 기기의 특정 OS 버전에서 났고, 결제 화면이 고해상도 배너 이미지를 한꺼번에 불러오고 있었습니다. 배너를 나눠 불러오게 바꾼 뒤 크래시가 사라졌습니다. 분석 과정과 기기별 점검 방법을 팀 위키에 정리했고, 지금도 새 화면을 출시하기 전에 그 점검 목록을 씁니다."
+          }
+        ],
+        "portfolio": {
+          "file_name": "portfolio.pdf",
+          "file_size": 48
+        }
+      },
+      "transitions": [
+        {
+          "question_id": 3092,
+          "reason": "button",
+          "next": 3093,
+          "seconds": 26.592,
+          "kind": "직무",
+          "next_kind": "직무"
+        },
+        {
+          "question_id": 3093,
+          "reason": "button",
+          "next": 3094,
+          "seconds": 45.273,
+          "kind": "직무",
+          "next_kind": "인성"
+        },
+        {
+          "question_id": 3094,
+          "reason": "button",
+          "next": 3095,
+          "seconds": 36.72,
+          "kind": "인성",
+          "next_kind": "인성"
+        },
+        {
+          "question_id": 3095,
+          "reason": "button",
+          "next": 3096,
+          "seconds": 30.181,
+          "kind": "인성",
+          "next_kind": "기업"
+        },
+        {
+          "question_id": 3096,
+          "reason": "button",
+          "next": 3097,
+          "seconds": 24.692,
+          "kind": "기업",
+          "next_kind": "기업"
+        },
+        {
+          "question_id": 3097,
+          "reason": "button",
+          "next": "interview_end",
+          "seconds": 28.471,
+          "kind": "기업",
+          "next_kind": "interview_end"
+        }
+      ],
+      "frames": [
+        {
+          "t": 1795417933703,
+          "dir": "recv",
+          "msg": {
+            "type": "connected",
+            "session_id": 819
+          }
+        },
+        {
+          "t": 1795417941280,
+          "dir": "recv",
+          "msg": {
+            "type": "question",
+            "question_id": 3092,
+            "seq": 1,
+            "total": 6,
+            "text": "지원자님께서 React Native 환경에서 이미지 로딩 성능을 개선한 경험을 바탕으로, 저희 회사에서 현재 직면하고 있는 모바일 앱의 사용자 경험 저하 문제, 특히 초기 로딩 시간 지연으로 인한 사용자 이탈률 증가에 어떻게 접근하고 해결 방안을 제시하실 수 있을지 설명해 주실 수 있을까요?",
+            "think_sec": 5,
+            "answer_sec": 60
+          }
+        },
+        {
+          "t": 1795417941389,
+          "dir": "recv",
+          "msg": {
+            "type": "audio"
+          }
+        },
+        {
+          "t": 1795417962978,
+          "dir": "sent",
+          "msg": {
+            "type": "question_audio_ended",
+            "question_id": 3092
+          }
+        },
+        {
+          "t": 1795417962980,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "think",
+            "ends_at": "2026-11-23T07:12:47.977763+00:00"
+          }
+        },
+        {
+          "t": 1795417968657,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "answer",
+            "ends_at": "2026-11-23T07:13:47.978672+00:00"
+          }
+        },
+        {
+          "t": 1795417970078,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "응답이 느려지는",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417970973,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "응답이 느려지는 문제가 있었습니다",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417971513,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "응답이 느려지는 문제가 있었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417972413,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417973677,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417974519,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417975765,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417976324,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을 찾았고,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417977217,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417978420,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417979324,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417980526,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417980526,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417981721,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417982623,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417983825,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417984722,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417985322,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417986218,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417987119,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417988319,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417989226,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는 습관을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795417989454,
+          "dir": "sent",
+          "msg": {
+            "type": "answer_done",
+            "question_id": 3092
+          }
+        },
+        {
+          "t": 1795417989623,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는 습관을 갖게",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795417989629,
+          "dir": "recv",
+          "msg": {
+            "type": "answer_end",
+            "question_id": 3092,
+            "reason": "button"
+          }
+        },
+        {
+          "t": 1795417989629,
+          "dir": "recv",
+          "msg": {
+            "type": "evaluating",
+            "question_id": 3092
+          }
+        },
+        {
+          "t": 1795418016221,
+          "dir": "recv",
+          "msg": {
+            "type": "question",
+            "question_id": 3093,
+            "seq": 2,
+            "total": 6,
+            "text": "LangChain을 공부하면서 얻은 경험을 바탕으로, KnowBridge 프로젝트에서 문맥 유지와 관련된 검색 효율성을 향상시키기 위한 전략을 어떻게 적용하실 수 있을까요?",
+            "think_sec": 5,
+            "answer_sec": 60
+          }
+        },
+        {
+          "t": 1795418016283,
+          "dir": "recv",
+          "msg": {
+            "type": "audio"
+          }
+        },
+        {
+          "t": 1795418028955,
+          "dir": "sent",
+          "msg": {
+            "type": "question_audio_ended",
+            "question_id": 3093
+          }
+        },
+        {
+          "t": 1795418028958,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "think",
+            "ends_at": "2026-11-23T07:13:53.956458+00:00"
+          }
+        },
+        {
+          "t": 1795418034608,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "answer",
+            "ends_at": "2026-11-23T07:14:53.957171+00:00"
+          }
+        },
+        {
+          "t": 1795418036071,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418036974,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418038179,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418039088,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418039381,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418040548,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 별",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418041481,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418042700,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418043584,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418044166,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418045043,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 관",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418045994,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418047198,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418048055,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는 습관을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418048987,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418048987,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "습관을 갖게 되었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418049551,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "갖게 되었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418050519,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이상",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418051081,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이상입니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418052273,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네,",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418052273,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418053164,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리긴",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418054068,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리겠습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418054964,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418055616,
+          "dir": "sent",
+          "msg": {
+            "type": "answer_done",
+            "question_id": 3093
+          }
+        },
+        {
+          "t": 1795418055854,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418055868,
+          "dir": "recv",
+          "msg": {
+            "type": "answer_end",
+            "question_id": 3093,
+            "reason": "button"
+          }
+        },
+        {
+          "t": 1795418055870,
+          "dir": "recv",
+          "msg": {
+            "type": "evaluating",
+            "question_id": 3093
+          }
+        },
+        {
+          "t": 1795418101141,
+          "dir": "recv",
+          "msg": {
+            "type": "question",
+            "question_id": 3094,
+            "seq": 3,
+            "total": 6,
+            "text": "크래시 리포트를 기기와 OS 버전별로 분류하며 문제의 근본 원인을 파악하려 노력하셨는데, 이러한 끝까지 파고드는 태도가 팀 내에서 복잡한 기술적 이슈 해결 과정에서 어떻게 발휘될 수 있을지 구체적인 사례를 들어 설명해 주실 수 있을까요?",
+            "think_sec": 5,
+            "answer_sec": 60
+          }
+        },
+        {
+          "t": 1795418101233,
+          "dir": "recv",
+          "msg": {
+            "type": "audio"
+          }
+        },
+        {
+          "t": 1795418119542,
+          "dir": "sent",
+          "msg": {
+            "type": "question_audio_ended",
+            "question_id": 3094
+          }
+        },
+        {
+          "t": 1795418119544,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "think",
+            "ends_at": "2026-11-23T07:15:24.542899+00:00"
+          }
+        },
+        {
+          "t": 1795418125072,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "answer",
+            "ends_at": "2026-11-23T07:16:24.544327+00:00"
+          }
+        },
+        {
+          "t": 1795418126478,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "데이터는 캐시",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418127325,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "데이터는 캐시에 두었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418127629,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "데이터는 캐시에 두었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418128579,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418129479,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418130676,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418131534,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418132135,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418133074,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418133939,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측된",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418135139,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418136035,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는 습관을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418136941,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418136941,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "습관을 갖게 되었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418137581,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "갖게 되었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418138428,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이상",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418139032,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이상입니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418140227,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네,",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418140228,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "네,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418141125,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리긴",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418142023,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리겠습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418142926,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418144127,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418145027,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418145815,
+          "dir": "sent",
+          "msg": {
+            "type": "answer_done",
+            "question_id": 3094
+          }
+        },
+        {
+          "t": 1795418145983,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API의 응답이 느려져",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418145990,
+          "dir": "recv",
+          "msg": {
+            "type": "answer_end",
+            "question_id": 3094,
+            "reason": "button"
+          }
+        },
+        {
+          "t": 1795418145992,
+          "dir": "recv",
+          "msg": {
+            "type": "evaluating",
+            "question_id": 3094
+          }
+        },
+        {
+          "t": 1795418182710,
+          "dir": "recv",
+          "msg": {
+            "type": "question",
+            "question_id": 3095,
+            "seq": 4,
+            "total": 6,
+            "text": "메모리 제약 환경에서의 문제 해결 경험을 바탕으로, 팀 내에서 예상치 못한 기술적 난관에 직면했을 때 끝까지 파고드는 태도를 어떻게 발휘하여 문제를 해결하셨는지 구체적인 사례를 들어 설명해 주실 수 있을까요?",
+            "think_sec": 5,
+            "answer_sec": 60
+          }
+        },
+        {
+          "t": 1795418182796,
+          "dir": "recv",
+          "msg": {
+            "type": "audio"
+          }
+        },
+        {
+          "t": 1795418199560,
+          "dir": "sent",
+          "msg": {
+            "type": "question_audio_ended",
+            "question_id": 3095
+          }
+        },
+        {
+          "t": 1795418199562,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "think",
+            "ends_at": "2026-11-23T07:16:44.561623+00:00"
+          }
+        },
+        {
+          "t": 1795418205199,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "answer",
+            "ends_at": "2026-11-23T07:17:44.560421+00:00"
+          }
+        },
+        {
+          "t": 1795418206644,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "있었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418207529,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418208761,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418209662,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418210562,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418211454,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을 찾았고,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418212353,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418213526,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418214414,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418215369,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418215675,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418216857,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 별",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418217724,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418218677,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418219836,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418220218,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418221317,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418222228,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418223450,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418224325,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는 습관을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418225234,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418225235,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "습관을 갖게 되었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418225514,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "갖게 되었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418226027,
+          "dir": "sent",
+          "msg": {
+            "type": "answer_done",
+            "question_id": 3095
+          }
+        },
+        {
+          "t": 1795418226322,
+          "dir": "recv",
+          "msg": {
+            "type": "answer_end",
+            "question_id": 3095,
+            "reason": "button"
+          }
+        },
+        {
+          "t": 1795418226325,
+          "dir": "recv",
+          "msg": {
+            "type": "evaluating",
+            "question_id": 3095
+          }
+        },
+        {
+          "t": 1795418256503,
+          "dir": "recv",
+          "msg": {
+            "type": "question",
+            "question_id": 3096,
+            "seq": 5,
+            "total": 6,
+            "text": "Q1",
+            "think_sec": 5,
+            "answer_sec": 60
+          }
+        },
+        {
+          "t": 1795418256509,
+          "dir": "recv",
+          "msg": {
+            "type": "audio"
+          }
+        },
+        {
+          "t": 1795418257898,
+          "dir": "sent",
+          "msg": {
+            "type": "question_audio_ended",
+            "question_id": 3096
+          }
+        },
+        {
+          "t": 1795418257900,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "think",
+            "ends_at": "2026-11-23T07:17:42.899184+00:00"
+          }
+        },
+        {
+          "t": 1795418263397,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "answer",
+            "ends_at": "2026-11-23T07:18:42.899075+00:00"
+          }
+        },
+        {
+          "t": 1795418264757,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "문제가 있었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418265353,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "문제가 있었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418266256,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418267158,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418268359,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418269262,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418270164,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을 찾았고,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418271063,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418271970,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418273168,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418274071,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418274370,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418275320,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 별",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418276459,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418277365,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418278565,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418278866,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이 줄었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418280063,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418280964,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418281864,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418283066,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는 습관을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418284012,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이 과정에서 추측보다 측정을 먼저 하는",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418284013,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "갖게 되었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418284208,
+          "dir": "sent",
+          "msg": {
+            "type": "answer_done",
+            "question_id": 3096
+          }
+        },
+        {
+          "t": 1795418284265,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "갖게 되었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418284379,
+          "dir": "recv",
+          "msg": {
+            "type": "answer_end",
+            "question_id": 3096,
+            "reason": "button"
+          }
+        },
+        {
+          "t": 1795418284384,
+          "dir": "recv",
+          "msg": {
+            "type": "evaluating",
+            "question_id": 3096
+          }
+        },
+        {
+          "t": 1795418309071,
+          "dir": "recv",
+          "msg": {
+            "type": "question",
+            "question_id": 3097,
+            "seq": 6,
+            "total": 6,
+            "text": "Q2",
+            "think_sec": 5,
+            "answer_sec": 60
+          }
+        },
+        {
+          "t": 1795418309076,
+          "dir": "recv",
+          "msg": {
+            "type": "audio"
+          }
+        },
+        {
+          "t": 1795418310465,
+          "dir": "sent",
+          "msg": {
+            "type": "question_audio_ended",
+            "question_id": 3097
+          }
+        },
+        {
+          "t": 1795418310467,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "think",
+            "ends_at": "2026-11-23T07:18:35.467590+00:00"
+          }
+        },
+        {
+          "t": 1795418316098,
+          "dir": "recv",
+          "msg": {
+            "type": "phase",
+            "phase": "answer",
+            "ends_at": "2026-11-23T07:19:35.468362+00:00"
+          }
+        },
+        {
+          "t": 1795418317533,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리기",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418318410,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "말씀드리겠습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418319351,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418320250,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418321471,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418322368,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API의 응답이 느려져",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418323258,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "이전 프로젝트에서 주문 API의 응답이 느려질",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418323530,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "문제가 있었",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418324120,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "문제가 있었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418325067,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418326296,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418327174,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418328066,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418328954,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "먼저 로그와 쿼리 실행 계획을 확인해서 원인을 찾았고,",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418329832,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418330738,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418331987,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418332881,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418333209,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "인덱스를 추가하고 자주 읽는 데이터는 캐시에 두었습니다.",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418334106,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 별",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418335231,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418336143,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반",
+            "is_final": false
+          }
+        },
+        {
+          "t": 1795418336357,
+          "dir": "sent",
+          "msg": {
+            "type": "answer_done",
+            "question_id": 3097
+          }
+        },
+        {
+          "t": 1795418336607,
+          "dir": "recv",
+          "msg": {
+            "type": "transcript",
+            "text": "그 결과 평균 응답 시간이 절반 가까이",
+            "is_final": true
+          }
+        },
+        {
+          "t": 1795418336670,
+          "dir": "recv",
+          "msg": {
+            "type": "answer_end",
+            "question_id": 3097,
+            "reason": "button"
+          }
+        },
+        {
+          "t": 1795418336675,
+          "dir": "recv",
+          "msg": {
+            "type": "evaluating",
+            "question_id": 3097
+          }
+        },
+        {
+          "t": 1795418365141,
+          "dir": "recv",
+          "msg": {
+            "type": "interview_end",
+            "answered_count": 6,
+            "ended_at": "2026-11-23T07:19:25.127226+00:00"
+          }
+        }
+      ]
+    }
+  ]
+}
